@@ -6,4 +6,4 @@
 
 # Inspiration
 - https://research.swtch.com/
-- https://ciechanow.ski/archives/
+- https://ciechanow.ski/
