@@ -7,6 +7,9 @@ https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/
 https://mermaid.live/
 https://rmoff.net/2023/07/19/blog-writing-for-developers/
 -->
+
+https://github.com/search?q=repo%3Adjango%2Fdjango%20%22get_extra_restriction%22&type=code
+https://docs.djangoproject.com/en/2.0/ref/models/querysets/#filteredrelation-objects
  
 <!--
 whose generic sql query building functionality is encompassed in a Filter Group (which, in Quorum parlance, is a collection of filters for a specific dataset's Filter Set) that is shared between four separate datasets (Contacts, PAC Organizations, Elections, and Transactions)
